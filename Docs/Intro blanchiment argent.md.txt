@@ -1,0 +1,19 @@
+Introduction et étude théorique du blanchiment d’argent
+
+1. Introduction générale
+
+Le développement des technologies financières et des moyens de paiement numériques a profondément transformé le secteur financier. Parmi ces innovations, la blockchain et les cryptomonnaies, notamment Bitcoin, occupent une place importante grâce à leur capacité à enregistrer et à transférer des actifs numériques sans nécessiter systématiquement un intermédiaire financier traditionnel.
+
+Cependant, ces nouvelles technologies présentent également des défis en matière de sécurité financière et de lutte contre les activités illicites. Le blanchiment d’argent constitue notamment un risque important, car il consiste à dissimuler l’origine illégale de fonds afin de leur donner une apparence légale.
+
+Dans ce contexte, l’analyse des transactions sur la blockchain peut contribuer à améliorer la traçabilité des mouvements financiers et à détecter certains comportements potentiellement suspects.
+
+Ce projet vise à étudier le phénomène du blanchiment d’argent, à comprendre les mécanismes de lutte contre ce phénomène et à examiner la contribution de la technologie blockchain dans la surveillance et l’analyse des transactions Bitcoin.
+
+2. Définition du blanchiment d’argent
+
+Le blanchiment d’argent est un processus qui consiste à dissimuler l’origine criminelle ou illégale de fonds afin de leur donner une apparence licite.
+
+Il permet aux personnes impliquées dans des activités illégales d’utiliser leurs revenus comme s’ils provenaient d’activités économiques légales.
+
+Le blanchiment d’argent représente une menace pour l’intégrité du système financier, car il facilite la circulation de fonds issus d’activités criminelles et peut fragiliser la confiance dans les institutions financières.
