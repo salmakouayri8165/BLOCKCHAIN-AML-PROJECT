@@ -17,3 +17,259 @@ Le blanchiment d’argent est un processus qui consiste à dissimuler l’origin
 Il permet aux personnes impliquées dans des activités illégales d’utiliser leurs revenus comme s’ils provenaient d’activités économiques légales.
 
 Le blanchiment d’argent représente une menace pour l’intégrité du système financier, car il facilite la circulation de fonds issus d’activités criminelles et peut fragiliser la confiance dans les institutions financières.
+3. Les trois principales étapes du blanchiment d’argent
+
+Le processus de blanchiment d’argent est généralement présenté en trois étapes principales :
+
+3.1. Le placement (Placement)
+
+Le placement correspond à l’introduction des fonds d’origine illégale dans le système financier ou économique.
+
+Cette étape peut se faire par le dépôt d’argent liquide dans des comptes bancaires, l’achat de biens ou l’utilisation de certaines activités commerciales.
+
+Exemple : une personne dépose dans un établissement financier des sommes provenant d’une activité criminelle afin de les intégrer dans le circuit financier.
+
+3.2. L’empilement ou la dissimulation (Layering)
+
+Cette étape consiste à multiplier les opérations financières afin de rendre difficile l’identification de l’origine des fonds.
+
+Elle peut prendre plusieurs formes :
+
+* Des transferts successifs entre différents comptes.
+* La multiplication des transactions.
+* Le recours à des sociétés intermédiaires.
+* Des transferts entre différents pays.
+
+Exemple : des fonds passent par plusieurs comptes et intermédiaires afin de compliquer leur traçabilité.
+
+3.3. L’intégration (Integration)
+
+L’intégration représente la dernière étape du processus. Elle consiste à réintroduire les fonds dans l’économie en leur donnant une apparence légale.
+
+Les fonds peuvent être utilisés pour acheter des biens immobiliers, financer des entreprises ou réaliser des investissements.
+
+Exemple : une personne utilise des fonds blanchis pour financer un investissement commercial qui semble provenir d’une activité légitime.
+
+4. Les principales techniques de blanchiment d’argent
+
+Plusieurs techniques peuvent être utilisées pour dissimuler l’origine des fonds :
+
+* Le fractionnement : diviser une somme importante en plusieurs petites opérations.
+* Les sociétés écrans : utiliser des entreprises dont l’activité réelle ou les bénéficiaires sont difficiles à identifier.
+* Les transferts multiples : faire circuler les fonds entre plusieurs comptes ou intermédiaires.
+* Les opérations internationales : transférer des fonds entre différents pays pour compliquer leur suivi.
+* L’utilisation des cryptomonnaies : exploiter certaines caractéristiques des actifs numériques pour tenter de dissimuler les mouvements de fonds.
+
+Ces techniques peuvent rendre le travail de surveillance et d’identification des opérations suspectes plus complexe.
+
+5. Le dispositif de lutte contre le blanchiment d’argent (AML)
+
+AML signifie « Anti-Money Laundering », soit la lutte contre le blanchiment d’argent.
+
+Il désigne l’ensemble des règles, procédures et mécanismes destinés à prévenir, détecter et signaler les opérations financières suspectes.
+
+Les principales mesures AML comprennent :
+
+5.1. La connaissance du client (KYC)
+
+Le KYC (Know Your Customer) consiste à vérifier l’identité des clients et à mieux connaître leur activité, leur situation et l’origine de leurs fonds.
+
+5.2. La surveillance des transactions
+
+Les établissements financiers surveillent les opérations afin de détecter des mouvements inhabituels ou incompatibles avec le profil du client.
+
+5.3. Le signalement des opérations suspectes
+
+Lorsqu’une opération présente des caractéristiques suspectes, les organismes concernés peuvent effectuer un signalement auprès des autorités compétentes, conformément à la réglementation applicable.
+
+5.4. Le rôle du GAFI
+
+Le Groupe d’action financière (GAFI ou FATF) est un organisme international qui élabore des recommandations pour lutter contre le blanchiment de capitaux et le financement du terrorisme.
+
+Ses recommandations constituent une référence importante pour les politiques de prévention et de surveillance financière.
+
+6. Le lien entre le blanchiment d’argent et les cryptomonnaies
+
+Le développement des cryptomonnaies a introduit de nouvelles possibilités de transfert et de conservation de valeur.
+
+Bitcoin, par exemple, repose sur une blockchain publique qui enregistre les transactions et permet de consulter les mouvements entre adresses.
+
+Cette transparence constitue un avantage pour l’analyse financière et la traçabilité. Toutefois, les adresses Bitcoin ne correspondent pas directement à l’identité réelle de leurs utilisateurs. Elles sont pseudonymes.
+
+Certaines personnes peuvent tenter d’exploiter cette caractéristique pour dissimuler leurs activités financières.
+
+L’analyse des transactions Bitcoin peut donc contribuer à identifier des schémas inhabituels, notamment :
+
+* Des transferts successifs entre plusieurs adresses.
+* Une fragmentation inhabituelle des montants.
+* Des mouvements de fonds complexes.
+* Des interactions avec des services présentant des risques élevés.
+
+Il est toutefois important de préciser qu’un comportement inhabituel ne constitue pas automatiquement une preuve de blanchiment d’argent.
+
+7. Conclusion
+
+Le blanchiment d’argent représente un défi majeur pour les systèmes financiers. Il repose sur différentes techniques visant à dissimuler l’origine illégale des fonds et à leur donner une apparence légitime.
+
+La mise en place de dispositifs AML, notamment le KYC, la surveillance des transactions et le signalement des opérations suspectes, permet de renforcer la prévention de ces activités.
+
+Dans ce contexte, la blockchain Bitcoin présente un intérêt particulier grâce à la transparence et à la traçabilité de ses transactions. Son analyse peut contribuer à la détection de certains comportements suspects, tout en nécessitant des outils adaptés et une interprétation prudente des résultats.
+8. Références bibliographiques
+
+1. Groupe d’action financière (GAFI/FATF). Recommandations internationales relatives à la lutte contre le blanchiment de capitaux et le financement du terrorisme.
+    https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html
+2. GAFI/FATF. Virtual Assets – Présentation des risques et des mesures de prévention concernant les actifs virtuels.
+    https://www.fatf-gafi.org/en/topics/virtual-assets.html
+3. GAFI/FATF. Quick Guide on Assessing the Money Laundering Risks of Virtual Assets and VASPs.
+    https://www.fatf-gafi.org/en/publications/Methodsandtrends/quick-guide-on-assessing-ML-risks-of-VA-and-VASPs.html
+4. Bitcoin Developer Guide. Documentation technique sur le fonctionnement de Bitcoin.
+    https://developer.bitcoin.org/devguide/
+
+9. Outils utilisés
+
+* GitHub et GitHub Desktop pour la gestion du projet.
+* Explorateur blockchain pour consulter les transactions.
+* Assistant d’intelligence artificielle pour aider à structurer et rédiger le document, avec vérification des informations à partir de sources institutionnelles.
+Les 5 éléments à ajouter
+1. Les trois étapes du blanchiment d'argent
+
+Placement
+
+Empilement (dissimulation)
+
+Intégration
+
+2. Les principales techniques de blanchiment
+
+Entreprises fictives.
+
+Fausses factures.
+
+Transactions financières suspectes.
+
+Immobilier.
+
+Utilisation abusive des cryptomonnaies.
+
+3. Le rôle de l'AML
+
+Définition de l'AML.
+
+KYC.
+
+Surveillance des transactions.
+
+Détection des opérations suspectes.
+
+Prévention du blanchiment.
+
+4. Le lien entre blanchiment et cryptomonnaies
+
+Risques liés aux cryptomonnaies.
+
+Utilisation de Bitcoin.
+
+Traçabilité des transactions sur la blockchain.
+
+5. Les sources bibliographiques
+
+GAFI.
+
+TRACFIN.
+
+Sources académiques et institutionnelles.
+
+Où ajouter ces éléments ?
+Tu dois respecter cet ordre dans ton document :
+
+Introduction générale.
+
+Définition du blanchiment d'argent.
+
+Les trois étapes du blanchiment.
+
+Les techniques de blanchiment.
+
+Le rôle de l'AML.
+
+Le lien entre blanchiment et cryptomonnaies.
+
+Conclusion.
+
+Bibliographie.
+
+Ce que tu dois faire sur GitLab
+Ajouter les parties manquantes sous la définition.
+
+Vérifier que les cinq éléments sont présents.
+
+Enregistrer ton document.
+
+Faire un Commit pour envoyer tes modifications sur GitLab.
+3. Les trois étapes du blanchiment d'argent
+
+Le blanchiment d'argent se déroule généralement en trois étapes principales :
+
+3.1 Le placement
+
+Le placement consiste à introduire des fonds d'origine illégale dans le système financier. Cette étape représente le premier contact entre l'argent illicite et les circuits financiers.
+
+3.2 L'empilement (Layering)
+
+L'empilement consiste à multiplier les opérations financières afin de compliquer l'identification de l'origine des fonds. Cette étape vise à rendre leur traçabilité plus difficile.
+
+3.3 L'intégration
+
+L'intégration correspond à la réintroduction des fonds dans l'économie sous une apparence légale. À ce stade, les fonds peuvent sembler provenir d'activités économiques licites.
+
+4. Les principales techniques de blanchiment d'argent
+
+Il existe plusieurs techniques utilisées dans les activités de blanchiment d'argent. Parmi les principales, on trouve :
+
+Les sociétés écrans : structures utilisées pour dissimuler l'identité des véritables bénéficiaires ou l'origine des fonds.
+Les fausses factures : documents commerciaux qui donnent une apparence légale à des opérations financières fictives.
+Le blanchiment immobilier : utilisation de transactions immobilières pour dissimuler l'origine de certains fonds.
+Le commerce international : manipulation de certaines opérations commerciales afin de masquer l'origine ou la valeur réelle des fonds.
+Les transactions financières complexes : opérations multiples pouvant rendre l'origine des fonds plus difficile à identifier.
+5. Le rôle de la lutte contre le blanchiment d'argent (AML)
+
+AML signifie « Anti-Money Laundering », c'est-à-dire la lutte contre le blanchiment d'argent.
+
+L'AML regroupe les mesures et les mécanismes destinés à prévenir, détecter et signaler les activités financières suspectes.
+
+Ses principaux mécanismes sont :
+
+Le KYC (Know Your Customer) : vérification de l'identité des clients.
+La surveillance des transactions : analyse des opérations financières afin d'identifier les comportements inhabituels.
+La détection des activités suspectes : identification des opérations présentant des risques de blanchiment.
+La déclaration de soupçon : transmission des informations pertinentes aux autorités compétentes.
+La réglementation : application des règles nationales et internationales de prévention du blanchiment.
+
+Le GAFI joue un rôle important dans l'élaboration des recommandations internationales en matière de lutte contre le blanchiment d'argent. TRACFIN participe à la détection et à l'analyse du renseignement financier en France.
+
+6. Le lien entre blanchiment d'argent et cryptomonnaies
+
+Les cryptomonnaies, comme Bitcoin, permettent d'effectuer des transactions numériques à travers des réseaux décentralisés utilisant la technologie blockchain.
+
+Bien que ces technologies offrent des avantages en matière de rapidité et de transparence, elles peuvent également être utilisées dans des activités financières illicites.
+
+Les principaux risques sont liés à l'utilisation de pseudonymes, aux transferts internationaux rapides et à certaines méthodes visant à compliquer le suivi des transactions.
+
+Cependant, la blockchain publique conserve un historique des transactions qui peut être analysé pour identifier des mouvements financiers suspects.
+
+L'analyse des transactions Bitcoin peut ainsi contribuer à la lutte contre le blanchiment d'argent en permettant de suivre les mouvements des fonds et de détecter certaines activités inhabituelles.
+
+7. Conclusion générale
+
+Le blanchiment d'argent constitue une menace importante pour le système financier et l'économie mondiale. Son étude permet de comprendre les différentes étapes et techniques utilisées pour dissimuler l'origine des fonds illicites.
+
+La lutte contre ce phénomène repose sur des mécanismes de prévention, de surveillance et de détection, notamment les dispositifs AML et KYC.
+
+Enfin, la technologie blockchain représente un outil intéressant pour améliorer la traçabilité des transactions financières et contribuer à la détection des activités suspectes liées aux cryptomonnaies.
+
+8. Références bibliographiques
+GAFI (Groupe d'action financière) : https://www.fatf-gafi.org/
+TRACFIN : https://www.economie.gouv.fr/tracfin
+ACPR : https://acpr.banque-france.fr/
+Europol : https://www.europol.europa.eu/
+Nakamoto, S. (2008). Bitcoin: A Peer-to-Peer Electronic Cash System. https://bitcoin.org/bitcoin.pdf
